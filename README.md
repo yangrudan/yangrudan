@@ -8,6 +8,16 @@
 
 <!-- 文章放在 [知乎 · 新战鲸](https://www.zhihu.com/people/da-yu-hai-tang-15-70) 和 [CSDN · 天空是什么颜色](https://blog.csdn.net/weixin_41808500)。 -->
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yangrudan/yangrudan/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yangrudan/yangrudan/output/github-contribution-grid-snake.svg">
+  <img alt="yangrudan's GitHub contribution snake animation" src="https://raw.githubusercontent.com/yangrudan/yangrudan/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
 ---
 
 ✨ *Stay curious, keep shipping.* ✨
